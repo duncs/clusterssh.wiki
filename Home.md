@@ -12,10 +12,7 @@ within the cluster.  Performing these commands all at once via this
 tool ensures all nodes are kept in sync.
 
 ##Recent Updates
-
-I have now started the re-write for Series 4 which includes moving away from using GNU tools to a standard Perl module layout.
-
-I have also registered the 'App::ClusterSSH' module name on CPAN.
+A rewrite is in progress which is the version 4 series.  The new version moves away from using GNU tools and instead is pure-perl (registered under the module name 'App::ClusterSSH' on CPAN).  The re-write will allow for better automated testing and rationalising the options, as well as removing some long standing annoyances with window management.
 
 If anyone wishes to help with the code re-write, please [mailto:duncan_ferguson@users.sf.net email me].
 If you have any suggestions for extra items (or spot any typos), or you would like access to make changes yourself, please [mailto:duncan_ferguson@users.sourceforge.net email me].
