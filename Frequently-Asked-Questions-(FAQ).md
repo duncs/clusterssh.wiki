@@ -87,7 +87,7 @@ Be aware of using "reserved names" and no check is currently performed for them.
 
 #How do I use XXX with ClusterSSH
 
-Telnet, RSH and Console can already be used with Clusterssh - see teh 'ctel', 'crsh' and 'ccon' commands.  Other software may be used with some code modifications.
+Telnet, RSH and Console can already be used with Clusterssh - see the 'ctel', 'crsh' and 'ccon' commands.  Other software may be used with some code modifications.
 
 #Problems, issues and work-arounds
 
@@ -110,3 +110,5 @@ MultiXTerm - http://expect.nist.gov/example/multixterm.man.html
 C3 - http://www.csm.ornl.gov/torc/C3/C3documentation.shtml
 
 Keyboardcast - http://packages.ubuntulinux.org/dapper/gnome/keyboardcast
+
+PuTTYCS - PuTTY Command Sender - http://www.millardsoftware.com/puttycs
