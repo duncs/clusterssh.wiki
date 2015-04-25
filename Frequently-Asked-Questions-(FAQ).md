@@ -97,6 +97,10 @@ To connect to machine X you need to first connect to machine Y
 
 To do this you can either use ChainSSH or set up an appropriate ssh tunnel - see ProxyCommand in the ssh_config man page for entries to add to your ~/.ssh/config file
 
+#Related Software
+
+ClusterSSH has a wrapper for Vagrant (see https://github.com/purpleidea/oh-my-vagrant/blob/master/extras/vagrant.bashrc#L88) 
+
 #Alternatives to ClusterSSH
 
 Just in case ClusterSSH doesn't quite do what you want or work as you expect, these alternatives are available (depending on platform and OS)
@@ -110,5 +114,7 @@ MultiXTerm - http://expect.nist.gov/example/multixterm.man.html
 C3 - http://www.csm.ornl.gov/torc/C3/C3documentation.shtml
 
 Keyboardcast - http://packages.ubuntulinux.org/dapper/gnome/keyboardcast
+
+
 
 PuTTYCS - PuTTY Command Sender - http://www.millardsoftware.com/puttycs
