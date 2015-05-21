@@ -6,7 +6,7 @@ This tool is intended for (but not limited to) cluster administration where the 
 
 ##Announcements
 
-Announcements will still be sent via the project [http://sourceforge.net/mail/?group_id=89139 mailing list] and also via the [twitter feed](https://twitter.com/clusterssh).
+Announcements will still be sent via the project [mailing list](http://sourceforge.net/mail/?group_id=89139) and also via the [twitter feed](https://twitter.com/clusterssh).
 
 ##Latest Release
 
