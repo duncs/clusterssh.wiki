@@ -107,13 +107,13 @@ Just in case ClusterSSH doesn't quite do what you want or work as you expect, th
 
 BitCluster - http://www.bitmover.com/bitcluster/
 
-PConsole - [[http://www.xs4all.nl/%7Ewalterj/pconsole/|http://www.xs4all.nl/~walterj/pconsole/]]
+PConsole - http://www.heiho.net/pconsole/
 
 MultiXTerm - http://expect.nist.gov/example/multixterm.man.html
 
 C3 - http://www.csm.ornl.gov/torc/C3/C3documentation.shtml
 
-Keyboardcast - http://packages.ubuntulinux.org/dapper/gnome/keyboardcast
+Keyboardcast - https://launchpad.net/keyboardcast
 
 
 
