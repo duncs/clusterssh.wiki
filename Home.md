@@ -10,7 +10,7 @@ Announcements will still be sent via the project [mailing list](http://sourcefor
 
 ##Latest Release
 
-Version 4.07 was released on the 30th of April 2016.
+Version 4.08 was released on the 18th of October 2016.
 
 The software is available from [Perl CPAN](http://search.cpan.org/search?query=app::clusterssh) and the [sourceforge download page](https://sourceforge.net/projects/clusterssh/files/2.%20ClusterSSH%20Series%204/).
 
