@@ -97,6 +97,10 @@ To connect to machine X you need to first connect to machine Y
 
 To do this you can either use ChainSSH or set up an appropriate ssh tunnel - see ProxyCommand in the ssh_config man page for entries to add to your ~/.ssh/config file
 
+## Pasting into the console does not work
+
+You may need to enable an X11 setting to do this - the X documentation suggests adding `*selectToClipboard: true` to the /etc/X11/app-defaults/XTerm file.  See issue #80 for more information.
+
 #Related Software
 
 ClusterSSH has a wrapper for Vagrant (see https://github.com/purpleidea/oh-my-vagrant/blob/master/extras/vagrant.bashrc#L88) 
