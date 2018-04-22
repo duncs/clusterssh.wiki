@@ -103,7 +103,7 @@ You may need to enable an X11 setting to do this - the X documentation suggests 
 
 # Related Software
 
-ClusterSSH has a wrapper for Vagrant (see https://github.com/purpleidea/oh-my-vagrant/blob/master/extras/vagrant.bashrc#L88) 
+ClusterSSH has a wrapper for Vagrant (see https://github.com/purpleidea/oh-my-vagrant/blob/6bf200caa923174e1a1af146d24069e0309c948e/extras/vagrant.bashrc#L226) 
 
 # Alternatives to ClusterSSH
 
