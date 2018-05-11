@@ -79,8 +79,8 @@ cssh -u > /etc/csshrc</tt>
 
 To add a cluster definition to this file, use the following format
 
-cluster_tag1 = server1 server2 user@server3
-cluster_tag2 = server4 server5
+cluster_tag1 = server1 server2 user@server3  
+cluster_tag2 = server4 server5  
 clusters = cluster_tag1 cluster_tag2
 
 Be aware of using "reserved names" and no check is currently performed for them.
