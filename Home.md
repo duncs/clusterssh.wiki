@@ -30,7 +30,3 @@ Some of the bugs in the tracker require specific installs/setups which I do not 
 Source code is available from [GitHub](http://github.com/duncs/clusterssh).
 
 
-# Some urls I've getted info:
-* [https://ubuntu.com/tutorials/how-to-kubernetes-cluster-on-raspberry-pi#1-overview](https://ubuntu.com/tutorials/how-to-kubernetes-cluster-on-raspberry-pi#1-overview)
-
-* [https://clusterhat.com/](https://clusterhat.com/)
